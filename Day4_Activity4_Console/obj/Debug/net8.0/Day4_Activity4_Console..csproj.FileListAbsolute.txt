@@ -1,0 +1,14 @@
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\bin\Debug\net8.0\Day4_Activity4_Console..exe
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\bin\Debug\net8.0\Day4_Activity4_Console..deps.json
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\bin\Debug\net8.0\Day4_Activity4_Console..runtimeconfig.json
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\bin\Debug\net8.0\Day4_Activity4_Console..dll
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\bin\Debug\net8.0\Day4_Activity4_Console..pdb
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\Day4_Activity4_Console..GeneratedMSBuildEditorConfig.editorconfig
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\Day4_Activity4_Console..AssemblyInfoInputs.cache
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\Day4_Activity4_Console..AssemblyInfo.cs
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\Day4_Activity4_Console..csproj.CoreCompileInputs.cache
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\Day4_Activity4_Console..dll
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\refint\Day4_Activity4_Console..dll
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\Day4_Activity4_Console..pdb
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\Day4_Activity4_Console..genruntimeconfig.cache
+Z:\saranjan\C#\CSharpDay4LabActivity\Day4_Activity4_Console\obj\Debug\net8.0\ref\Day4_Activity4_Console..dll
